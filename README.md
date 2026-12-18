@@ -30,7 +30,7 @@ static const struct me mino = {
 };
 ```
 
-<a href="https://mino.180sx.tech"><img src="site-reef-tank.png" alt="mino.180sx.tech: a reef aquarium with fish, coral and my laptop and server connected by pipes" width="100%"></a>
+<a href="https://mino.180sx.tech"><img src="site-deep-sea.png" alt="mino.180sx.tech: a deep-sea aquarium with a repair bot, glowing fish and my laptop and server connected by pipes" width="100%"></a>
 
 ## What I am working on
 
