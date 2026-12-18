@@ -20,7 +20,8 @@ static const struct me mino = {
 	.role      = "IT apprentice, 3rd year, SOC team",
 	.setup     = (const char *const[]){ "a MacBook I sit at",
 	                                    "an old MacBook running NixOS as a home server",
-	                                    "Tailscale in between", NULL },
+	                                    "Tailscale in between",
+	                                    "Claude Code and Codex through T3 Code", NULL },
 	.languages = (const char *const[]){ "C", "Go", "JavaScript", "TypeScript",
 	                                    "Python", "shell", NULL },
 	.into      = (const char *const[]){ "self-hosting", "coding agents", "racing games",
@@ -29,7 +30,7 @@ static const struct me mino = {
 };
 ```
 
-<a href="https://mino.180sx.tech"><img src="site-dialup-board.png" alt="mino.180sx.tech: a dial-up board with a chrome mino logo and a modem dialer log" width="100%"></a>
+<a href="https://mino.180sx.tech"><img src="site-reef-tank.png" alt="mino.180sx.tech: a reef aquarium with fish, coral and my laptop and server connected by pipes" width="100%"></a>
 
 ## What I am working on
 
